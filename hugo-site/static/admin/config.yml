@@ -4,6 +4,7 @@ backend:
   branch: estrutura-explore
 
 locale: pt
+publish_mode: editorial_workflow
 
 site_url: https://sauerkrautelectronics.com.br
 display_url: https://sauerkrautelectronics.com.br
