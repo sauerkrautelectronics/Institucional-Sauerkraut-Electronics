@@ -95,6 +95,32 @@
             overflow-wrap: anywhere;
         }
 
+        .article-downloads {
+            margin-top: 35px;
+            padding: 22px;
+            background: #101e2b;
+            border: 1px solid #26394b;
+            border-radius: 8px;
+        }
+
+        .article-downloads h2 {
+            color: #48c3ee;
+            font-size: 1.4rem;
+            margin-bottom: 12px;
+        }
+
+        .article-downloads ul {
+            padding-left: 22px;
+        }
+
+        .article-downloads li {
+            margin: 8px 0;
+        }
+
+        .article-downloads a {
+            overflow-wrap: anywhere;
+        }
+
         .article-content h2 {
             color: #48c3ee;
             font-size: 1.6rem;
@@ -250,6 +276,25 @@
                 <div class="article-content">
                     {{ .Content }}
                 </div>
+
+                {{ $downloads := .Params.downloads }}
+                {{ if not $downloads }}
+                    {{ with .Params.download_file }}
+                        {{ $downloads = slice . }}
+                    {{ end }}
+                {{ end }}
+
+                {{ with $downloads }}
+                    <section class="article-downloads">
+                        <h2>Arquivos para download</h2>
+                        <ul>
+                            {{ range . }}
+                                <li><a href="{{ . | relURL }}">{{ path.Base . }}</a></li>
+                            {{ end }}
+                        </ul>
+                    </section>
+                {{ end }}
+
             </article>
 
             {{ with .CurrentSection }}
