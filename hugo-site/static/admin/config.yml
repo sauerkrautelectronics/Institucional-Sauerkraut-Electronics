@@ -456,10 +456,6 @@ collections:
         widget: datetime
         required: true
 
-      - label: Estado da publicação (marque para manter como rascunho)
-        name: draft
-        widget: boolean
-        default: true
 
       - label: Arquivos para download
         name: downloads
@@ -504,10 +500,6 @@ collections:
         widget: datetime
         required: true
 
-      - label: Estado da publicação (marque para manter como rascunho)
-        name: draft
-        widget: boolean
-        default: true
 
       - label: Arquivos para download
         name: downloads
