@@ -34,7 +34,7 @@ collections:
     label_singular: Projeto Aberto
     folder: hugo-site/content/projetos-abertos
     create: true
-    delete: false
+    delete: true
     filter:
       field: cms_collection
       value: projetos-abertos
@@ -140,7 +140,7 @@ collections:
     label_singular: Projeto Comercial
     folder: hugo-site/content/projetos-comerciais
     create: true
-    delete: false
+    delete: true
     path: "{{slug}}/index"
     extension: md
     format: yaml-frontmatter
@@ -238,7 +238,7 @@ collections:
     label_singular: Tutorial ou Guia
     folder: hugo-site/content/tutoriais-e-guias
     create: true
-    delete: false
+    delete: true
     path: "{{slug}}/index"
     extension: md
     format: yaml-frontmatter
@@ -336,7 +336,7 @@ collections:
     label_singular: Dica ou Técnica
     folder: hugo-site/content/dicas-e-tecnicas
     create: true
-    delete: false
+    delete: true
     path: "{{slug}}/index"
     extension: md
     format: yaml-frontmatter
@@ -434,7 +434,7 @@ collections:
     label_singular: Arquivo e Download
     folder: hugo-site/content/arquivos-e-downloads
     create: true
-    delete: false
+    delete: true
     path: "{{slug}}/index"
     extension: md
     format: yaml-frontmatter
@@ -478,7 +478,7 @@ collections:
     label_singular: Nota e Referência
     folder: hugo-site/content/notas-e-referencias-tecnicas
     create: true
-    delete: false
+    delete: true
     path: "{{slug}}/index"
     extension: md
     format: yaml-frontmatter
@@ -521,7 +521,7 @@ collections:
     label: Ofertas-Relâmpago
     label_singular: Configuração das Ofertas
     format: toml
-    delete: false
+    delete: true
     files:
       - name: ofertas
         label: Gerenciar ofertas
